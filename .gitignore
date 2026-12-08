@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.venv/
+*.xlsx
+!/CST_Case_Study_data__1_.xlsx
+data/
+my-results/
